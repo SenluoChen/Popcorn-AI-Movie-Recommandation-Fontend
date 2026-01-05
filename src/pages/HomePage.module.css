@@ -1,0 +1,17 @@
+.homePopular {
+  position: relative;
+}
+
+.homePopular::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--brand-900);
+  filter: brightness(0.82);
+  z-index: 0;
+}
+
+.homePopular > * {
+  position: relative;
+  z-index: 1;
+}
