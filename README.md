@@ -1,6 +1,6 @@
-# Popcorn — Natural Language Movie Recommender
+# Popcorn - Natural Language Movie Recommender
 
-Hi — I built Popcorn to let you describe the kind of movie you want in plain English (for example, "romantic comedies from the 90s") and get relevant recommendations with posters and where to watch them.
+I built Popcorn to let you describe the kind of movie you want in plain English (for example, "romantic comedies from the 90s") and get relevant recommendations with posters and where to watch them.
 
 What it does
 
@@ -67,42 +67,3 @@ Where to look
 - App source: `src/`
 - Mock backend: `mock-backend/server.js`
 - CI config: `.github/workflows/ci.yml`
-
-If you'd like, I can also help scan the git history for leaked secrets, set up a remote repository and push the code, or prepare a simple S3/CloudFront deployment script.
-# Popcorn – Natural Language Movie Recommender
-
-## Présentation
-Application React/TypeScript qui transforme une description en langage naturel (ex : "Je recherche des comédies romantiques des années 90.") en recommandations de films, puis affiche les plateformes disponibles (watch providers) selon la région.
-
-## Fonctionnalités
-- Recommandation par langage naturel (règles/keywords) → TMDb search/discover
-- Liste de résultats avec affiches
-- Page détail film avec plateformes disponibles (stream / rent / buy)
-
-## Setup
-1) Installer
-
-```bash
-npm install
-```
-
-2) Configurer `.env`
-
-Copier d'abord le fichier d'exemple puis renseigner vos variables localement (ne pas committer de fichiers `.env*`).
-
-```bash
-cp .env.example .env.local
-```
-
-```dotenv
-REACT_APP_TMDB_API_KEY=YOUR_TMDB_V3_KEY
-```
-
-3) Lancer
-
-```bash
-npm start
-```
-
-## Notes
-Les plateformes dépendent du pays/région (déduit via `navigator.language`, fallback `US`).
